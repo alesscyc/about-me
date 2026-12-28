@@ -13,12 +13,32 @@ function Projects() {
       <div className="project-list">
         {p.projects.map((project, i) => (
           <div key={i} className="project-card">
-            <h3>
-              <a href={project.url} target="_blank" rel="noopener noreferrer">
-                {project.name}
-              </a>
-            </h3>
+            <div className="project-header">
+              <h3>
+                <a href={project.url} target="_blank" rel="noopener noreferrer">
+                  {project.name}
+                </a>
+              </h3>
+              {project.type && (
+                <span className="project-type">{project.type}</span>
+              )}
+            </div>
             <p>{project.description}</p>
+            {project.links && project.links.length > 0 && (
+              <div className="project-links">
+                {project.links.map((link, j) => (
+                  <a
+                    key={j}
+                    href={link.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="project-link"
+                  >
+                    {link.label} &rarr;
+                  </a>
+                ))}
+              </div>
+            )}
           </div>
         ))}
       </div>

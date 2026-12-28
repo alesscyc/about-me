@@ -82,6 +82,21 @@ export const profile = {
       url: "https://github.com/alesscyc/stock-platform",
     },
     {
+      name: "Orca",
+      type: "Open-source contribution",
+      type_zh: "開源貢獻",
+      description: "TypeScript and React desktop app for managing AI coding agents, with merged pull requests improving chat UI, editor tabs, and source control.",
+      description_zh: "使用 TypeScript 和 React 建構的桌面應用程式，用於管理 AI 編程代理，已合併多項改善聊天介面、編輯器分頁及原始碼控制的 Pull Requests。",
+      url: "https://github.com/stablyai/orca",
+      links: [
+        {
+          label: "Merged pull requests",
+          label_zh: "已合併的 Pull Requests",
+          url: "https://github.com/stablyai/orca/pulls?q=is%3Apr+author%3Aalesscyc+is%3Amerged",
+        },
+      ],
+    },
+    {
       name: "Health Management App",
       description: "An Android app connecting patients and healthcare providers with real-time health monitoring via Fitbit wearables, scheduled reminders, and Firestore data sync. Built with Java, Android Studio, and Firebase.",
       description_zh: "一款連接患者與醫療提供者的 Android 應用程式，透過 Fitbit 穿戴裝置進行即時健康監測、預約提醒和 Firestore 資料同步。使用 Java、Android Studio 和 Firebase 建構。",
